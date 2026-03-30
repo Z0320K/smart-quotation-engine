@@ -1,0 +1,27 @@
+# Python sanal ortamı
+venv/
+env/
+ENV/
+
+# Hassas bilgiler (E-posta şifreleri vb.)
+.env
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Excel dosyaları (Geçici ve çıktı dosyaları)
+*.xlsx
+~$*.xlsx
+
+# Frontend bağımlılıkları (Next.js için çok önemli!)
+node_modules/
+.next/
+out/
+build/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
